@@ -1,3 +1,3 @@
 # UserManagement
-### ****uasermod -s admin /bin/bash**** change user shell 
+### ****uasermod -s admin /bin/bash**** `_change user shell_` 
 ## ****uasermod -L admin**** lock user
