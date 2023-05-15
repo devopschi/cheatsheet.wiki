@@ -1,4 +1,4 @@
-***
+> ***
 > # UserManagement
 > ##  usermod
 >  **summary switch**
@@ -26,16 +26,13 @@
 > * sudo usermod -s /bin/sh test_user
 > 8. append admin to sudo group
 > *  usermod -a admin - G sudo
- 
-***
+> ***
 > ## groupadd
 >  is used to create a new user group.
 > * sudo groupadd developers 
-
-***
+> ***
 > ## passwd
 > used to change the user account passwords
-
-***
+> ***
 
 
