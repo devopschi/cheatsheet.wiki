@@ -33,7 +33,9 @@
 > * sudo groupadd developers 
 
 ***
-## passwd
+> ## passwd
 > used to change the user account passwords
+
+***
 
 
