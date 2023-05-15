@@ -1,6 +1,13 @@
 ***
 > # UserManagement
 > ##  usermod
+### summary switch
+[-c "comment"]
+[-d "home directory"]
+[-e "expiry date ]
+[-g "group"]
+[-L "lock user"]
+[-U "Unlock"]
 >  1. To add a comment for a user 
 > * sudo usermod -c "This is test user" test_user
 > 2. To change the home directory of a user
@@ -9,6 +16,12 @@
 > * sudo usermod -e 2020-05-29 test_user
 > 4.  To change the group of a user 
 > * sudo usermod -g admins test_user
-
+> 5.  To lock a user
+> * sudo usermod -L test_user
+> 6. To unlock a user
+> * sudo usermod -U test_user
+> 7. To create a shell for the user
+> * sudo usermod -s /bin/sh test_user
+ 
 ***
 
