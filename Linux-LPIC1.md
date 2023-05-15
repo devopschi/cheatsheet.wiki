@@ -28,4 +28,6 @@
 > *  usermod -a admin - G sudo
  
 ***
+> ## groupadd
+> * sudo groupadd developers 
 
