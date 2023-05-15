@@ -29,5 +29,6 @@
  
 ***
 > ## groupadd
+>  is used to create a new user group.
 > * sudo groupadd developers 
 
