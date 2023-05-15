@@ -2,7 +2,7 @@
 > # UserManagement
 > ##  usermod
 > ### summary switch
-[-c "comment"]
+> [-c "comment"]
 [-d "home directory"]
 [-e "expiry date ]
 [-g "group"]
