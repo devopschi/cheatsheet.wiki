@@ -36,5 +36,9 @@
 > ***
 
 > # Time & Date Management
+>##  date ==> Mon 15 May 2023 11:34:40 PM UTC
+> * date "+%Y %m" ==> 2023 05
+> * date "+%Y-%m-%d"==> 2023-05-15
+
 
 
