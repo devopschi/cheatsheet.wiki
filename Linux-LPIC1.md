@@ -1,7 +1,7 @@
 ***
 > # UserManagement
 > ##  usermod
-### summary switch
+> ### summary switch
 [-c "comment"]
 [-d "home directory"]
 [-e "expiry date ]
