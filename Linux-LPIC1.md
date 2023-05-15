@@ -40,6 +40,6 @@
 > * date ==> Mon 15 May 2023 11:34:40 PM UTC
 > * date "+%Y %m" ==> 2023 05
 > * date "+%Y-%m-%d"==> 2023-05-15
-
+> example : mkdir back-`date +%Y-%m-%d-%T`===>back-2023-05-15-23:53:18
 
 
