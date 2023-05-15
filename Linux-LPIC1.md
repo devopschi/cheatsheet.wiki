@@ -8,6 +8,8 @@
 [-g "group"]
 [-L "lock user"]
 [-U "Unlock"]
+[-a "append"]
+[-G 'group"]
 >  1. To add a comment for a user 
 > * sudo usermod -c "This is test user" test_user
 > 2. To change the home directory of a user
@@ -22,6 +24,8 @@
 > * sudo usermod -U test_user
 > 7. To create a shell for the user
 > * sudo usermod -s /bin/sh test_user
+> 8. append admin to sudo group
+> *  usermod -a admin - G sudo
  
 ***
 
