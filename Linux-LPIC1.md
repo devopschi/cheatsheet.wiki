@@ -32,3 +32,8 @@
 >  is used to create a new user group.
 > * sudo groupadd developers 
 
+***
+## passwd
+> used to change the user account passwords
+
+
