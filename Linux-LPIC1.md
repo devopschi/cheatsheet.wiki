@@ -48,4 +48,5 @@
 > * nano  /etc/systemd/timesyncd.conf
 ![image](https://github.com/devopschi/cheatsheet/assets/117500536/b1d5165b-95d0-466a-afa4-bcfdc474d017)
 > * sudo systemctl status time-sync.target
+> * timedatectl set-ntp true
 
