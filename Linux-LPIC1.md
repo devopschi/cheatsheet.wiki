@@ -41,5 +41,11 @@
 > * date "+%Y %m" ==> 2023 05
 > * date "+%Y-%m-%d"==> 2023-05-15
 > example : mkdir back-`date +%Y-%m-%d-%T`===>back-2023-05-15-23:53:18
+> ## timedatectl
+> * timedatectl list-timezones
+> * timedatectl set-timezone Asia/Tehran
+> ## NTP Client 
+> * nano  /etc/systemd/timesyncd.conf
+![image](https://github.com/devopschi/cheatsheet/assets/117500536/b1d5165b-95d0-466a-afa4-bcfdc474d017)
 
 
